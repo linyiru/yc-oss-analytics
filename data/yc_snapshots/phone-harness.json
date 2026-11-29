@@ -3,7 +3,7 @@
  "name": "Phone Harness",
  "batch": "F26",
  "website": "https://phone-harness.com/",
- "github_url": "https://github.com/ShawnPana/phone-harness",
+ "github_url": null,
  "tags": [
   "Open Source",
   "API",
@@ -32,8 +32,6 @@
    "url": "https://www.ycombinator.com/launches/WdR-phone-harness-let-your-agent-tap-scroll-and-type-on-your-iphone-or-android"
   }
  ],
- "page_repos": [
-  "ShawnPana/phone-harness"
- ],
- "fetched_at": "2026-11-15T13:20:47+00:00"
+ "page_repos": [],
+ "fetched_at": "2026-11-29T14:56:54+00:00"
 }

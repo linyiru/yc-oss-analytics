@@ -3,7 +3,7 @@
  "name": "Caveman",
  "batch": "F26",
  "website": "https://caveman.so",
- "github_url": "https://github.com/caveman-ai",
+ "github_url": null,
  "tags": [
   "Developer Tools",
   "Open Source",
@@ -16,7 +16,12 @@
  "location": "Amsterdam, Netherlands",
  "country": "NL",
  "partner": "Max Kolysh",
- "founders": [],
+ "founders": [
+  {
+   "name": "Julius Brussee",
+   "title": "Founder/CEO"
+  }
+ ],
  "launches": [
   {
    "slug": "XQG-caveman-f26-is-building-the-cloud-for-ai-agents",
@@ -28,5 +33,5 @@
   }
  ],
  "page_repos": [],
- "fetched_at": "2026-11-23T17:11:47+00:00"
+ "fetched_at": "2026-11-29T14:56:33+00:00"
 }

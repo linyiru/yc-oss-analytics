@@ -3,7 +3,7 @@
  "name": "ByteAsk",
  "batch": "F26",
  "website": "https://byteask.ai/",
- "github_url": "",
+ "github_url": null,
  "tags": [
   "Developer Tools",
   "Open Source",
@@ -37,5 +37,5 @@
   }
  ],
  "page_repos": [],
- "fetched_at": "2026-11-24T16:52:59+00:00"
+ "fetched_at": "2026-11-29T14:56:32+00:00"
 }

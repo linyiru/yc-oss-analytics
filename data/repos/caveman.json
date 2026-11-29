@@ -11,7 +11,13 @@
   "name": "Caveman",
   "year_founded": 2026,
   "location": "Amsterdam, Netherlands",
-  "partner": "Max Kolysh"
+  "partner": "Max Kolysh",
+  "founders": [
+   {
+    "name": "Julius Brussee",
+    "title": "Founder/CEO"
+   }
+  ]
  },
  "metrics": {
   "stars": 111635,

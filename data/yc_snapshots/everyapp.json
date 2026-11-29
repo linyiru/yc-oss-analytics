@@ -3,7 +3,7 @@
  "name": "EveryApp",
  "batch": "F26",
  "website": "https://everyapp.com",
- "github_url": "https://github.com/every-app/every-app",
+ "github_url": null,
  "tags": [
   "Developer Tools",
   "Open Source",
@@ -34,5 +34,5 @@
  "page_repos": [
   "every-app/every-app"
  ],
- "fetched_at": "2026-10-30T12:00:35+00:00"
+ "fetched_at": "2026-11-29T14:56:36+00:00"
 }
