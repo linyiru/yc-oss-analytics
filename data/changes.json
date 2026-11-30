@@ -1,8 +1,10 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "appeared": [],
- "disappeared": [],
+ "disappeared": [
+  "onetriangle"
+ ],
  "restored": [],
  "total_tracked": 203,
- "present": 186
+ "present": 185
 }

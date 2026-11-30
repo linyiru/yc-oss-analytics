@@ -3,7 +3,7 @@
  "name": "Gradon",
  "batch": "F26",
  "website": "https://heygradon.com/",
- "github_url": "",
+ "github_url": null,
  "tags": [
   "Construction",
   "B2B",
@@ -23,6 +23,10 @@
   {
    "name": "Yousef Helal",
    "title": "Founder/CTO"
+  },
+  {
+   "name": "Mohammad Pasta",
+   "title": "Founder/CPO"
   }
  ],
  "launches": [
@@ -36,5 +40,5 @@
   }
  ],
  "page_repos": [],
- "fetched_at": "2026-11-29T14:57:04+00:00"
+ "fetched_at": "2026-11-30T18:10:37+00:00"
 }
