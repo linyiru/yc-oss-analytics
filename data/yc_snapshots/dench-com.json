@@ -5,11 +5,11 @@
  "website": "https://dench.com",
  "github_url": "https://github.com/orgs/DenchHQ",
  "tags": [
-  "Workflow Automation",
-  "Open Source",
+  "Customer Success",
+  "Sales",
+  "Marketing",
   "CRM",
-  "AI",
-  "AI Assistant"
+  "AI"
  ],
  "status": "Active",
  "year_founded": 2025,
@@ -19,12 +19,12 @@
  "partner": "Aaron Epstein",
  "founders": [
   {
-   "name": "Mark Rachapoom",
-   "title": "Founder/COO"
+   "name": "Kumar Abhirup",
+   "title": "Founder/CEO"
   },
   {
-   "name": "Kumar Abhirup",
-   "title": "Founder/CTO"
+   "name": "Mark Rachapoom",
+   "title": "Founder/COO"
   }
  ],
  "launches": [
@@ -48,5 +48,5 @@
  "page_repos": [
   "orgs/DenchHQ"
  ],
- "fetched_at": "2026-11-21T14:03:45+00:00"
+ "fetched_at": "2026-12-03T06:05:21+00:00"
 }

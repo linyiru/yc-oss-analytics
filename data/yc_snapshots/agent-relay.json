@@ -3,11 +3,12 @@
  "name": "Agent Relay",
  "batch": "F26",
  "website": "https://agentrelay.com",
- "github_url": null,
+ "github_url": "",
  "tags": [
   "Developer Tools",
   "Swarm AI",
   "Open Source",
+  "Infrastructure",
   "AI"
  ],
  "status": "Active",
@@ -39,5 +40,5 @@
  "page_repos": [
   "agentworkforce/relay"
  ],
- "fetched_at": "2026-11-24T16:52:56+00:00"
+ "fetched_at": "2026-12-03T06:05:14+00:00"
 }

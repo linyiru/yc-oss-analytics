@@ -42,3 +42,4 @@
 {"date": "2026-11-20", "appeared": ["traceroot"], "disappeared": ["traceroot-ai"], "restored": [], "total_tracked": 203, "present": 187}
 {"date": "2026-11-25", "appeared": [], "disappeared": ["beam"], "restored": [], "total_tracked": 203, "present": 186}
 {"date": "2026-11-30", "appeared": [], "disappeared": ["onetriangle"], "restored": [], "total_tracked": 203, "present": 185}
+{"date": "2026-12-03", "appeared": [], "disappeared": ["char"], "restored": [], "total_tracked": 203, "present": 184}

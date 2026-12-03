@@ -1,8 +1,10 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "appeared": [],
- "disappeared": [],
+ "disappeared": [
+  "char"
+ ],
  "restored": [],
  "total_tracked": 203,
- "present": 185
+ "present": 184
 }
