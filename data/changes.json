@@ -1,10 +1,12 @@
 {
- "date": "2026-12-03",
- "appeared": [],
+ "date": "2026-12-04",
+ "appeared": [
+  "ambral"
+ ],
  "disappeared": [
-  "char"
+  "dench-com"
  ],
  "restored": [],
- "total_tracked": 203,
+ "total_tracked": 204,
  "present": 184
 }
