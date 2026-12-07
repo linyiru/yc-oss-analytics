@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "companies": {
   "ollama": {
    "github": "ollama/ollama",
@@ -7,7 +7,7 @@
    "status": "Active",
    "stars": 189285,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -17,7 +17,7 @@
    "status": "Active",
    "stars": 217307,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -27,7 +27,7 @@
    "status": "Active",
    "stars": 115902,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -37,7 +37,7 @@
    "status": "Active",
    "stars": 122844,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -47,7 +47,7 @@
    "status": "Acquired",
    "stars": 97264,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -57,7 +57,7 @@
    "status": "Active",
    "stars": 77074,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -67,7 +67,7 @@
    "status": "Active",
    "stars": 81302,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -77,7 +77,7 @@
    "status": "Active",
    "stars": 68947,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -87,7 +87,7 @@
    "status": "Active",
    "stars": 70104,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -97,7 +97,7 @@
    "status": "Acquired",
    "stars": 55602,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -107,7 +107,7 @@
    "status": "Acquired",
    "stars": 52700,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -117,7 +117,7 @@
    "status": "Active",
    "stars": 64567,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -127,7 +127,7 @@
    "status": "Active",
    "stars": 61925,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -137,7 +137,7 @@
    "status": "Acquired",
    "stars": 46145,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -147,7 +147,7 @@
    "status": "Active",
    "stars": 39914,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -157,7 +157,7 @@
    "status": "Active",
    "stars": 39228,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -167,7 +167,7 @@
    "status": "Active",
    "stars": 39807,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -177,7 +177,7 @@
    "status": "Active",
    "stars": 36266,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -187,7 +187,7 @@
    "status": "Active",
    "stars": 38364,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -197,7 +197,7 @@
    "status": "Active",
    "stars": 41389,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -207,7 +207,7 @@
    "status": "Active",
    "stars": 36109,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -217,7 +217,7 @@
    "status": "Active",
    "stars": 31849,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -227,7 +227,7 @@
    "status": "Acquired",
    "stars": 33686,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -237,7 +237,7 @@
    "status": "Active",
    "stars": 41068,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -247,7 +247,7 @@
    "status": "Active",
    "stars": 31000,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -257,7 +257,7 @@
    "status": "Acquired",
    "stars": 38258,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -267,7 +267,7 @@
    "status": "Active",
    "stars": 29084,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -277,7 +277,7 @@
    "status": "Active",
    "stars": 32088,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -287,7 +287,7 @@
    "status": "Active",
    "stars": 32790,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -297,7 +297,7 @@
    "status": "Acquired",
    "stars": 27016,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -307,7 +307,7 @@
    "status": "Active",
    "stars": 28915,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -328,7 +328,7 @@
    "status": "Acquired",
    "stars": 25207,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -338,7 +338,7 @@
    "status": "Active",
    "stars": 30028,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -348,7 +348,7 @@
    "status": "Public",
    "stars": 24577,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -358,7 +358,7 @@
    "status": "Active",
    "stars": 22771,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -368,7 +368,7 @@
    "status": "Active",
    "stars": 25911,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -378,7 +378,7 @@
    "status": "Active",
    "stars": 23619,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -388,7 +388,7 @@
    "status": "Active",
    "stars": 22487,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -409,7 +409,7 @@
    "status": "Active",
    "stars": 24142,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -419,7 +419,7 @@
    "status": "Active",
    "stars": 21277,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -429,7 +429,7 @@
    "status": "Active",
    "stars": 19785,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -439,7 +439,7 @@
    "status": "Active",
    "stars": 18819,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -449,7 +449,7 @@
    "status": "Active",
    "stars": 34387,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -459,7 +459,7 @@
    "status": "Active",
    "stars": 17197,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -469,7 +469,7 @@
    "status": "Active",
    "stars": 17577,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -479,7 +479,7 @@
    "status": "Active",
    "stars": 19000,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -489,7 +489,7 @@
    "status": "Active",
    "stars": 19915,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -499,7 +499,7 @@
    "status": "Active",
    "stars": 16899,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -509,7 +509,7 @@
    "status": "Active",
    "stars": 15347,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -519,7 +519,7 @@
    "status": "Active",
    "stars": 18350,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -529,7 +529,7 @@
    "status": "Active",
    "stars": 16548,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -539,7 +539,7 @@
    "status": "Active",
    "stars": 17630,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -549,7 +549,7 @@
    "status": "Acquired",
    "stars": 12883,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -559,7 +559,7 @@
    "status": "Acquired",
    "stars": 12499,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -569,7 +569,7 @@
    "status": "Active",
    "stars": 13235,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -579,7 +579,7 @@
    "status": "Acquired",
    "stars": 12583,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -589,7 +589,7 @@
    "status": "Active",
    "stars": 11891,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -599,7 +599,7 @@
    "status": "Acquired",
    "stars": 11747,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -620,7 +620,7 @@
    "status": "Active",
    "stars": 10958,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -630,7 +630,7 @@
    "status": "Active",
    "stars": 12047,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -640,7 +640,7 @@
    "status": "Active",
    "stars": 11052,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -650,7 +650,7 @@
    "status": "Active",
    "stars": 13391,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -660,7 +660,7 @@
    "status": "Active",
    "stars": 10967,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -670,7 +670,7 @@
    "status": "Acquired",
    "stars": 10105,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -680,7 +680,7 @@
    "status": "Acquired",
    "stars": 9499,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -690,7 +690,7 @@
    "status": "Acquired",
    "stars": 9398,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -700,7 +700,7 @@
    "status": "Active",
    "stars": 9275,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -710,7 +710,7 @@
    "status": "Active",
    "stars": 9131,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -720,7 +720,7 @@
    "status": "Active",
    "stars": 9591,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -730,7 +730,7 @@
    "status": "Active",
    "stars": 9216,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -751,7 +751,7 @@
    "status": "Active",
    "stars": 8061,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -761,7 +761,7 @@
    "status": "Active",
    "stars": 8691,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -771,7 +771,7 @@
    "status": "Inactive",
    "stars": 8102,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -781,7 +781,7 @@
    "status": "Active",
    "stars": 8396,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -791,7 +791,7 @@
    "status": "Acquired",
    "stars": 7568,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -801,7 +801,7 @@
    "status": "Inactive",
    "stars": 6898,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -811,7 +811,7 @@
    "status": "Active",
    "stars": 7265,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -821,7 +821,7 @@
    "status": "Acquired",
    "stars": 6771,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -831,7 +831,7 @@
    "status": "Active",
    "stars": 6835,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -841,7 +841,7 @@
    "status": "Active",
    "stars": 6900,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -851,7 +851,7 @@
    "status": "Active",
    "stars": 6161,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -861,7 +861,7 @@
    "status": "Active",
    "stars": 6280,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -871,7 +871,7 @@
    "status": "Acquired",
    "stars": 6304,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -881,7 +881,7 @@
    "status": "Active",
    "stars": 7044,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -902,7 +902,7 @@
    "status": "Acquired",
    "stars": 5093,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -912,7 +912,7 @@
    "status": "Inactive",
    "stars": 4890,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -922,7 +922,7 @@
    "status": "Acquired",
    "stars": 5152,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -932,7 +932,7 @@
    "status": "Active",
    "stars": 6345,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -942,7 +942,7 @@
    "status": "Active",
    "stars": 4854,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -952,7 +952,7 @@
    "status": "Inactive",
    "stars": 4218,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -962,7 +962,7 @@
    "status": "Acquired",
    "stars": 3812,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -972,7 +972,7 @@
    "status": "Acquired",
    "stars": 3844,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -982,7 +982,7 @@
    "status": "Active",
    "stars": 3925,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1003,7 +1003,7 @@
    "status": "Active",
    "stars": 3559,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1013,7 +1013,7 @@
    "status": "Active",
    "stars": 4053,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1023,7 +1023,7 @@
    "status": "Active",
    "stars": 3516,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1033,7 +1033,7 @@
    "status": "Acquired",
    "stars": 3333,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1043,7 +1043,7 @@
    "status": "Acquired",
    "stars": 3325,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1053,7 +1053,7 @@
    "status": "Acquired",
    "stars": 2838,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1063,7 +1063,7 @@
    "status": "Active",
    "stars": 2895,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1073,7 +1073,7 @@
    "status": "Inactive",
    "stars": 3100,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1083,7 +1083,7 @@
    "status": "Acquired",
    "stars": 2726,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1093,7 +1093,7 @@
    "status": "Acquired",
    "stars": 2663,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1103,7 +1103,7 @@
    "status": "Active",
    "stars": 2655,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1113,7 +1113,7 @@
    "status": "Acquired",
    "stars": 2637,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1123,7 +1123,7 @@
    "status": "Acquired",
    "stars": 2643,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1133,7 +1133,7 @@
    "status": "Active",
    "stars": 2842,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1143,7 +1143,7 @@
    "status": "Active",
    "stars": 2443,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1153,7 +1153,7 @@
    "status": "Active",
    "stars": 2191,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1174,7 +1174,7 @@
    "status": "Active",
    "stars": 2477,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1184,7 +1184,7 @@
    "status": "Inactive",
    "stars": 1843,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1194,7 +1194,7 @@
    "status": "Active",
    "stars": 1708,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1226,7 +1226,7 @@
    "status": "Acquired",
    "stars": 1530,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1236,7 +1236,7 @@
    "status": "Inactive",
    "stars": 1473,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1246,7 +1246,7 @@
    "status": "Acquired",
    "stars": 1339,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1256,7 +1256,7 @@
    "status": "Active",
    "stars": 1321,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1266,7 +1266,7 @@
    "status": "Active",
    "stars": 1502,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1276,7 +1276,7 @@
    "status": "Active",
    "stars": 2052,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1286,7 +1286,7 @@
    "status": "Inactive",
    "stars": 1138,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1296,7 +1296,7 @@
    "status": "Active",
    "stars": 15592,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1306,7 +1306,7 @@
    "status": "Inactive",
    "stars": 897,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1316,7 +1316,7 @@
    "status": "Active",
    "stars": 836,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1326,7 +1326,7 @@
    "status": "Acquired",
    "stars": 776,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1347,7 +1347,7 @@
    "status": "Active",
    "stars": 524,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1357,7 +1357,7 @@
    "status": "Inactive",
    "stars": 399,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1378,7 +1378,7 @@
    "status": "Inactive",
    "stars": 325,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1388,7 +1388,7 @@
    "status": "Inactive",
    "stars": 317,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1398,7 +1398,7 @@
    "status": "Active",
    "stars": 435,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1408,7 +1408,7 @@
    "status": "Inactive",
    "stars": 241,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1418,7 +1418,7 @@
    "status": "Acquired",
    "stars": 194,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1428,7 +1428,7 @@
    "status": "Active",
    "stars": 144,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1438,7 +1438,7 @@
    "status": "Inactive",
    "stars": 143,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1448,7 +1448,7 @@
    "status": "Active",
    "stars": 128,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1458,7 +1458,7 @@
    "status": "Active",
    "stars": 50,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1468,7 +1468,7 @@
    "status": "Inactive",
    "stars": 74,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1478,7 +1478,7 @@
    "status": "Acquired",
    "stars": 64,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1488,7 +1488,7 @@
    "status": "Active",
    "stars": 62,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1498,7 +1498,7 @@
    "status": "Inactive",
    "stars": 52,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1508,7 +1508,7 @@
    "status": "Active",
    "stars": 67,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1518,7 +1518,7 @@
    "status": "Active",
    "stars": 29,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1528,7 +1528,7 @@
    "status": "Active",
    "stars": 27,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1538,7 +1538,7 @@
    "status": "Acquired",
    "stars": 10,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1548,7 +1548,7 @@
    "status": "Active",
    "stars": 10,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1558,7 +1558,7 @@
    "status": "Acquired",
    "stars": 3,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1568,7 +1568,7 @@
    "status": "Inactive",
    "stars": 0,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1589,7 +1589,7 @@
    "status": "Inactive",
    "stars": 95,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1599,7 +1599,7 @@
    "status": "Active",
    "stars": 42,
    "source": "override",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1609,7 +1609,7 @@
    "status": "Active",
    "stars": 29085,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-20",
    "state": "present"
   },
@@ -1619,7 +1619,7 @@
    "status": "Active",
    "stars": 9856,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1629,7 +1629,7 @@
    "status": null,
    "stars": 288,
    "source": "override",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1639,7 +1639,7 @@
    "status": "Active",
    "stars": 1651,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1649,7 +1649,7 @@
    "status": "Active",
    "stars": 0,
    "source": "override",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1659,7 +1659,7 @@
    "status": "Active",
    "stars": 1529,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-06-09",
    "state": "present"
   },
@@ -1667,9 +1667,9 @@
    "github": "stablyai/orca",
    "batch": "?",
    "status": null,
-   "stars": 159622,
+   "stars": 162860,
    "source": "override",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-07-03",
    "state": "present"
   },
@@ -1679,7 +1679,7 @@
    "status": "Active",
    "stars": 3668,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-07-17",
    "state": "present"
   },
@@ -1689,7 +1689,7 @@
    "status": "Active",
    "stars": 231278,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-07-21",
    "state": "present"
   },
@@ -1699,7 +1699,7 @@
    "status": "Active",
    "stars": 793,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-07-21",
    "state": "present"
   },
@@ -1709,7 +1709,7 @@
    "status": "Active",
    "stars": 133,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-07-21",
    "state": "present"
   },
@@ -1719,7 +1719,7 @@
    "status": "Active",
    "stars": 157483,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-05",
    "state": "present"
   },
@@ -1729,7 +1729,7 @@
    "status": "Active",
    "stars": 1037,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-05",
    "state": "present"
   },
@@ -1739,7 +1739,7 @@
    "status": "Active",
    "stars": 852,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-05",
    "state": "present"
   },
@@ -1771,7 +1771,7 @@
    "status": "Inactive",
    "stars": 50,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-05",
    "state": "present"
   },
@@ -1803,7 +1803,7 @@
    "status": "Active",
    "stars": 15064,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-16",
    "state": "present"
   },
@@ -1824,7 +1824,7 @@
    "status": "Active",
    "stars": 1,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-08-24",
    "state": "present"
   },
@@ -1834,7 +1834,7 @@
    "status": "Active",
    "stars": 308,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-09-09",
    "state": "present"
   },
@@ -1844,7 +1844,7 @@
    "status": "Active",
    "stars": 438,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-09-15",
    "state": "present"
   },
@@ -1854,7 +1854,7 @@
    "status": "Active",
    "stars": 26,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-09-17",
    "state": "present"
   },
@@ -1864,7 +1864,7 @@
    "status": "Active",
    "stars": 10358,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-09-23",
    "state": "present"
   },
@@ -1874,7 +1874,7 @@
    "status": "Active",
    "stars": 30,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-09-26",
    "state": "present"
   },
@@ -1906,7 +1906,7 @@
    "status": "Active",
    "stars": 47,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-07",
    "state": "present"
   },
@@ -1916,7 +1916,7 @@
    "status": "Active",
    "stars": 3045,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-09",
    "state": "present"
   },
@@ -1926,7 +1926,7 @@
    "status": "Active",
    "stars": 125112,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-14",
    "state": "present"
   },
@@ -1936,7 +1936,7 @@
    "status": "Active",
    "stars": 2,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-15",
    "state": "present"
   },
@@ -1946,7 +1946,7 @@
    "status": "Active",
    "stars": 23,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-16",
    "state": "present"
   },
@@ -1967,7 +1967,7 @@
    "status": "Active",
    "stars": 139,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-21",
    "state": "present"
   },
@@ -1977,7 +1977,7 @@
    "status": "Active",
    "stars": 4647,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-23",
    "state": "present"
   },
@@ -1987,7 +1987,7 @@
    "status": "Active",
    "stars": 1728,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-27",
    "state": "present"
   },
@@ -1997,7 +1997,7 @@
    "status": "Active",
    "stars": 1344,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-27",
    "state": "present"
   },
@@ -2007,7 +2007,7 @@
    "status": "Active",
    "stars": 1,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-10-31",
    "state": "present"
   },
@@ -2017,7 +2017,7 @@
    "status": "Active",
    "stars": 967,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-11-11",
    "state": "present"
   },
@@ -2027,7 +2027,7 @@
    "status": "Active",
    "stars": 3,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-11-11",
    "state": "present"
   },
@@ -2037,7 +2037,7 @@
    "status": "Active",
    "stars": 94,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-11-19",
    "state": "present"
   },
@@ -2047,7 +2047,7 @@
    "status": "Active",
    "stars": 1553,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-11-20",
    "state": "present"
   },
@@ -2057,7 +2057,7 @@
    "status": "Active",
    "stars": 0,
    "source": "yc-tag",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "first_seen": "2026-12-04",
    "state": "present"
   }
