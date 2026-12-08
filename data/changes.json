@@ -1,8 +1,12 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "appeared": [],
- "disappeared": [],
- "restored": [],
+ "disappeared": [
+  "codestream"
+ ],
+ "restored": [
+  "beam"
+ ],
  "total_tracked": 204,
  "present": 184
 }
