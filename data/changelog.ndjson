@@ -45,3 +45,4 @@
 {"date": "2026-12-03", "appeared": [], "disappeared": ["char"], "restored": [], "total_tracked": 203, "present": 184}
 {"date": "2026-12-04", "appeared": ["ambral"], "disappeared": ["dench-com"], "restored": [], "total_tracked": 204, "present": 184}
 {"date": "2026-12-08", "appeared": [], "disappeared": ["codestream"], "restored": ["beam"], "total_tracked": 204, "present": 184}
+{"date": "2026-12-09", "appeared": ["sisyphus-labs"], "disappeared": [], "restored": ["codestream"], "total_tracked": 205, "present": 186}

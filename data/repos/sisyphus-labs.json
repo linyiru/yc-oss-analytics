@@ -1,0 +1,357 @@
+{
+ "slug": "sisyphus-labs",
+ "github": "sisyphuslabs/dori-superagent",
+ "yc": {
+  "batch": "W27",
+  "team_size": 1,
+  "status": "Active",
+  "one_liner": "Dori, the super-agent that works like you",
+  "website": "https://sisyphuslabs.ai",
+  "industry": "B2B"
+ },
+ "metrics": {
+  "stars": 292,
+  "forks": 74,
+  "watchers": 0,
+  "open_issues": 68,
+  "commits": 140,
+  "contributors": 19,
+  "license": "NOASSERTION",
+  "created": "2026-10-07",
+  "primary_lang": "TypeScript",
+  "license_detail": {
+   "spdx": "NOASSERTION",
+   "detected": "Sustainable Use + EE",
+   "model": "Open-core",
+   "source_available": true,
+   "ee": true
+  }
+ },
+ "tier": "cheap",
+ "timeline": {
+  "first": "2026-10-07",
+  "last": "2026-12-04",
+  "span_months": 1.9
+ },
+ "intensity": {
+  "commits_per_week": 17.2,
+  "per_day": 2.46,
+  "weekend_pct": 20.0,
+  "punchcard": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    0,
+    0,
+    0,
+    4,
+    2,
+    3,
+    4,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    1,
+    0,
+    2,
+    7,
+    7,
+    4,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    3,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    7,
+    3,
+    3,
+    1,
+    3,
+    2,
+    0,
+    2,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    4,
+    0,
+    4,
+    6,
+    2,
+    2,
+    0,
+    0
+   ]
+  ],
+  "dow": [
+   23,
+   11,
+   33,
+   40,
+   5,
+   6,
+   22
+  ],
+  "ai_coauthor_total": 0
+ },
+ "workflow": {
+  "conventional_pct": 94,
+  "conv": [
+   {
+    "k": "fix",
+    "v": 63
+   },
+   {
+    "k": "feat",
+    "v": 33
+   },
+   {
+    "k": "docs",
+    "v": 14
+   },
+   {
+    "k": "test",
+    "v": 8
+   },
+   {
+    "k": "ci",
+    "v": 5
+   },
+   {
+    "k": "chore",
+    "v": 5
+   },
+   {
+    "k": "refactor",
+    "v": 3
+   }
+  ],
+  "merge_pct": 2.8,
+  "median_msg_len": 82
+ },
+ "activity": {
+  "last_commit_days": 5,
+  "commits_30d": 61,
+  "commits_90d": 140,
+  "commits_365d": 140,
+  "active_contributors_90d": 19,
+  "years_since_first_commit": 0.2,
+  "liveness": 93,
+  "still_active": true,
+  "batch_year": 2027,
+  "batch_age_years": 0.0,
+  "class": "rising"
+ },
+ "monthly": [
+  {
+   "m": "2026-10",
+   "c": 8
+  },
+  {
+   "m": "2026-11",
+   "c": 124
+  },
+  {
+   "m": "2026-12",
+   "c": 8
+  }
+ ],
+ "contributors": [
+  {
+   "name": "YeonGyu-Kim",
+   "count": 73,
+   "pct": 52.1
+  },
+  {
+   "name": "Jonathannkayy",
+   "count": 21,
+   "pct": 15.0
+  },
+  {
+   "name": "Kyungwoo Seo",
+   "count": 11,
+   "pct": 7.9
+  },
+  {
+   "name": "SeungWon (Dennis)",
+   "count": 7,
+   "pct": 5.0
+  },
+  {
+   "name": "Brian Mok",
+   "count": 6,
+   "pct": 4.3
+  },
+  {
+   "name": "Jay",
+   "count": 4,
+   "pct": 2.9
+  },
+  {
+   "name": "Tiny",
+   "count": 3,
+   "pct": 2.1
+  },
+  {
+   "name": "ai.dlxkcl",
+   "count": 3,
+   "pct": 2.1
+  }
+ ],
+ "stack": {
+  "languages": {
+   "TypeScript": 1418833,
+   "Shell": 4082
+  },
+  "manifests": [
+   "package.json"
+  ],
+  "pkg_manager": "bun",
+  "deps_top": [],
+  "infra": [
+   "biome",
+   "bun"
+  ]
+ },
+ "churn": null,
+ "stars_curve": [],
+ "viral": null
+}
