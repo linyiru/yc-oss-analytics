@@ -1,12 +1,10 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "appeared": [
-  "sisyphus-labs"
+  "respan"
  ],
  "disappeared": [],
- "restored": [
-  "codestream"
- ],
- "total_tracked": 205,
- "present": 186
+ "restored": [],
+ "total_tracked": 206,
+ "present": 187
 }
