@@ -47,3 +47,4 @@
 {"date": "2026-12-08", "appeared": [], "disappeared": ["codestream"], "restored": ["beam"], "total_tracked": 204, "present": 184}
 {"date": "2026-12-09", "appeared": ["sisyphus-labs"], "disappeared": [], "restored": ["codestream"], "total_tracked": 205, "present": 186}
 {"date": "2026-12-10", "appeared": ["respan"], "disappeared": [], "restored": [], "total_tracked": 206, "present": 187}
+{"date": "2026-12-13", "appeared": ["wato"], "disappeared": [], "restored": [], "total_tracked": 207, "present": 188}

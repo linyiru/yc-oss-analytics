@@ -1,8 +1,10 @@
 {
- "date": "2026-12-12",
- "appeared": [],
+ "date": "2026-12-13",
+ "appeared": [
+  "wato"
+ ],
  "disappeared": [],
  "restored": [],
- "total_tracked": 206,
- "present": 187
+ "total_tracked": 207,
+ "present": 188
 }
