@@ -1,13 +1,11 @@
 {
- "slug": "reworkd",
- "name": "Reworkd",
+ "slug": "docket-2",
+ "name": "Docket",
  "batch": "S23",
- "website": "https://reworkd.ai",
- "github_url": "https://github.com/reworkd/AgentGPT",
+ "website": null,
+ "github_url": "",
  "tags": [
-  "Generative AI",
   "B2B",
-  "Open Source",
   "AI"
  ],
  "status": "Active",
@@ -48,8 +46,6 @@
    "url": "https://www.ycombinator.com/launches/J1r-reworkd-ai-the-open-source-zapier-of-ai-agents"
   }
  ],
- "page_repos": [
-  "reworkd/AgentGPT"
- ],
- "fetched_at": "2026-10-19T11:56:03+00:00"
+ "page_repos": [],
+ "fetched_at": "2026-12-15T00:18:11+00:00"
 }

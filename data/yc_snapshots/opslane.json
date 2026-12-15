@@ -1,14 +1,13 @@
 {
- "slug": "opslane",
- "name": "Opslane",
+ "slug": "macbox",
+ "name": "Macbox",
  "batch": "S24",
- "website": "https://opslane.com",
+ "website": "https://macbox.ai",
  "github_url": "github.com/opslane",
  "tags": [
   "Developer Tools",
-  "Open Source",
-  "Enterprise",
   "DevOps",
+  "Infrastructure",
   "AI"
  ],
  "status": "Active",
@@ -36,5 +35,5 @@
  "page_repos": [
   "opslane/opslane"
  ],
- "fetched_at": "2026-10-16T10:33:35+00:00"
+ "fetched_at": "2026-12-15T00:18:04+00:00"
 }
