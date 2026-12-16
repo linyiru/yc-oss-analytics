@@ -1,8 +1,10 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "appeared": [],
- "disappeared": [],
+ "disappeared": [
+  "ncompass-technologies"
+ ],
  "restored": [],
  "total_tracked": 207,
- "present": 188
+ "present": 187
 }
