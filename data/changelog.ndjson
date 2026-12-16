@@ -49,3 +49,4 @@
 {"date": "2026-12-10", "appeared": ["respan"], "disappeared": [], "restored": [], "total_tracked": 206, "present": 187}
 {"date": "2026-12-13", "appeared": ["wato"], "disappeared": [], "restored": [], "total_tracked": 207, "present": 188}
 {"date": "2026-12-16", "appeared": [], "disappeared": ["ncompass-technologies"], "restored": [], "total_tracked": 207, "present": 187}
+{"date": "2026-12-16", "appeared": [], "disappeared": ["reworkd", "opslane"], "restored": [], "total_tracked": 207, "present": 185}
