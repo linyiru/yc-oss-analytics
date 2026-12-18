@@ -386,6 +386,14 @@
  "viral": null,
  "yc_launches": [
   {
+   "slug": "aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend",
+   "title": "Orchestra for Teams: Take control of your AI coding spend",
+   "tagline": "Orchestra for Teams shows what your AI spend helps engineers ship and gives teams room to choose the right models for the job",
+   "date": "2026-12-17",
+   "votes": 0,
+   "url": "https://www.ycombinator.com/launches/aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend"
+  },
+  {
    "slug": "TgJ-orchestra-self-optimizing-inference-cloud-to-cut-your-ai-costs-by-100x",
    "title": "Orchestra: Self-optimizing inference cloud to cut your AI costs by 100x",
    "tagline": "Your AI inference gets smarter and cheaper the more you use it. ",
