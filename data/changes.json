@@ -1,8 +1,12 @@
 {
- "date": "2026-12-19",
- "appeared": [],
+ "date": "2026-12-20",
+ "appeared": [
+  "microsandbox"
+ ],
  "disappeared": [],
- "restored": [],
- "total_tracked": 207,
- "present": 185
+ "restored": [
+  "onetriangle"
+ ],
+ "total_tracked": 208,
+ "present": 187
 }
