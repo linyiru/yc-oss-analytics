@@ -1,0 +1,416 @@
+{
+ "slug": "stably-ai-orca",
+ "github": "stablyai/orca",
+ "yc": {
+  "batch": "W22",
+  "team_size": 25,
+  "status": "Active",
+  "one_liner": "We make Orca, MIT open source terminal-based agent orchestrator",
+  "website": "http://orca.dev",
+  "industry": "B2B"
+ },
+ "metrics": {
+  "stars": 201267,
+  "forks": 13051,
+  "watchers": 223,
+  "open_issues": 15326,
+  "commits": 35357,
+  "contributors": 1255,
+  "license": "MIT",
+  "created": "2026-03-17",
+  "primary_lang": "TypeScript",
+  "license_detail": {
+   "spdx": "MIT",
+   "detected": "MIT",
+   "model": "Permissive",
+   "source_available": false,
+   "ee": false
+  }
+ },
+ "tier": "cheap",
+ "timeline": {
+  "first": "2026-03-16",
+  "last": "2026-12-21",
+  "span_months": 9.2
+ },
+ "intensity": {
+  "commits_per_week": 887.1,
+  "per_day": 126.73,
+  "weekend_pct": 29.2,
+  "punchcard": [
+   [
+    287,
+    290,
+    208,
+    183,
+    140,
+    111,
+    97,
+    77,
+    86,
+    89,
+    131,
+    141,
+    184,
+    216,
+    193,
+    301,
+    306,
+    309,
+    295,
+    262,
+    307,
+    276,
+    305,
+    294
+   ],
+   [
+    275,
+    270,
+    164,
+    132,
+    101,
+    77,
+    77,
+    57,
+    65,
+    80,
+    138,
+    124,
+    175,
+    209,
+    243,
+    272,
+    290,
+    262,
+    228,
+    246,
+    176,
+    195,
+    231,
+    222
+   ],
+   [
+    269,
+    244,
+    164,
+    186,
+    132,
+    86,
+    93,
+    64,
+    71,
+    100,
+    128,
+    133,
+    181,
+    244,
+    253,
+    231,
+    242,
+    287,
+    262,
+    230,
+    237,
+    257,
+    295,
+    345
+   ],
+   [
+    345,
+    304,
+    197,
+    153,
+    112,
+    78,
+    89,
+    75,
+    78,
+    92,
+    120,
+    148,
+    168,
+    221,
+    237,
+    286,
+    320,
+    252,
+    251,
+    242,
+    305,
+    298,
+    320,
+    402
+   ],
+   [
+    285,
+    271,
+    266,
+    196,
+    160,
+    179,
+    133,
+    115,
+    128,
+    145,
+    193,
+    182,
+    226,
+    200,
+    252,
+    336,
+    301,
+    359,
+    384,
+    353,
+    300,
+    247,
+    262,
+    321
+   ],
+   [
+    370,
+    312,
+    260,
+    178,
+    158,
+    129,
+    98,
+    82,
+    92,
+    127,
+    136,
+    206,
+    252,
+    223,
+    196,
+    239,
+    262,
+    257,
+    342,
+    228,
+    280,
+    270,
+    270,
+    246
+   ],
+   [
+    267,
+    301,
+    179,
+    171,
+    133,
+    133,
+    122,
+    107,
+    114,
+    168,
+    136,
+    176,
+    160,
+    178,
+    220,
+    320,
+    289,
+    221,
+    309,
+    244,
+    248,
+    266,
+    290,
+    374
+   ]
+  ],
+  "dow": [
+   5088,
+   4309,
+   4734,
+   5093,
+   5794,
+   5213,
+   5126
+  ],
+  "ai_coauthor_total": 1352
+ },
+ "workflow": {
+  "conventional_pct": 80,
+  "conv": [
+   {
+    "k": "fix",
+    "v": 16941
+   },
+   {
+    "k": "perf",
+    "v": 3125
+   },
+   {
+    "k": "feat",
+    "v": 2795
+   },
+   {
+    "k": "test",
+    "v": 2562
+   },
+   {
+    "k": "refactor",
+    "v": 1113
+   },
+   {
+    "k": "release",
+    "v": 629
+   },
+   {
+    "k": "ci",
+    "v": 323
+   }
+  ],
+  "merge_pct": 0.0,
+  "median_msg_len": 74
+ },
+ "activity": {
+  "last_commit_days": 0,
+  "commits_30d": 12139,
+  "commits_90d": 23872,
+  "commits_365d": 35357,
+  "active_contributors_90d": 901,
+  "years_since_first_commit": 0.8,
+  "liveness": 100,
+  "still_active": true,
+  "batch_year": 2022,
+  "batch_age_years": 5.0,
+  "class": "evergreen"
+ },
+ "monthly": [
+  {
+   "m": "2026-03",
+   "c": 341
+  },
+  {
+   "m": "2026-04",
+   "c": 1010
+  },
+  {
+   "m": "2026-05",
+   "c": 2761
+  },
+  {
+   "m": "2026-06",
+   "c": 1635
+  },
+  {
+   "m": "2026-07",
+   "c": 1977
+  },
+  {
+   "m": "2026-08",
+   "c": 2055
+  },
+  {
+   "m": "2026-09",
+   "c": 2477
+  },
+  {
+   "m": "2026-10",
+   "c": 6148
+  },
+  {
+   "m": "2026-11",
+   "c": 8439
+  },
+  {
+   "m": "2026-12",
+   "c": 8514
+  }
+ ],
+ "contributors": [
+  {
+   "name": "Neil",
+   "count": 11242,
+   "pct": 31.8
+  },
+  {
+   "name": "Brennan Benson",
+   "count": 4689,
+   "pct": 13.3
+  },
+  {
+   "name": "Jinjing",
+   "count": 3920,
+   "pct": 11.1
+  },
+  {
+   "name": "OrcaWin",
+   "count": 3081,
+   "pct": 8.7
+  },
+  {
+   "name": "Jinwoo Hong",
+   "count": 3018,
+   "pct": 8.5
+  },
+  {
+   "name": "Kelvin Amoaba",
+   "count": 2653,
+   "pct": 7.5
+  },
+  {
+   "name": "github-actions[bot]",
+   "count": 795,
+   "pct": 2.2
+  },
+  {
+   "name": "Pr1p",
+   "count": 638,
+   "pct": 1.8
+  }
+ ],
+ "stack": {
+  "languages": {
+   "TypeScript": 239547806,
+   "JavaScript": 5764696,
+   "Rust": 781262,
+   "Swift": 607293,
+   "CSS": 401924,
+   "Python": 244102,
+   "PowerShell": 184454,
+   "C": 154099,
+   "Kotlin": 141599,
+   "HTML": 108014,
+   "Shell": 78457,
+   "C++": 55354,
+   "NSIS": 27152,
+   "Ruby": 22426,
+   "Dockerfile": 15445,
+   "Objective-C": 11170,
+   "Java": 3372,
+   "Batchfile": 999,
+   "VBScript": 745
+  },
+  "manifests": [
+   "package.json"
+  ],
+  "pkg_manager": "pnpm",
+  "deps_top": [
+   "@anthropic-ai/claude-agent-sdk",
+   "@orca/process-host",
+   "@parcel/watcher",
+   "i18next",
+   "jsonc-parser",
+   "node-pty",
+   "serve-sim",
+   "smol-toml",
+   "ssh2",
+   "tweetnacl",
+   "undici",
+   "ws",
+   "yaml",
+   "zod"
+  ],
+  "infra": [
+   "pnpm"
+  ]
+ },
+ "churn": null,
+ "stars_curve": [],
+ "viral": null
+}

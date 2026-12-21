@@ -2,13 +2,12 @@
  "slug": "stably-ai-orca",
  "name": "Stably AI (Orca)",
  "batch": "W22",
- "website": "http://onorca.dev/",
+ "website": "http://orca.dev",
  "github_url": "https://github.com/stablyai/orca",
  "tags": [
   "Developer Tools",
-  "SaaS",
-  "DevOps",
-  "Web Development",
+  "Chatbot",
+  "Open Source",
   "AI"
  ],
  "status": "Active",
@@ -40,5 +39,5 @@
  "page_repos": [
   "stablyai/orca"
  ],
- "fetched_at": "2026-10-19T11:56:06+00:00"
+ "fetched_at": "2026-12-21T14:04:19+00:00"
 }

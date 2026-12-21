@@ -1,12 +1,10 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "appeared": [
-  "microsandbox"
+  "stably-ai-orca"
  ],
  "disappeared": [],
- "restored": [
-  "onetriangle"
- ],
- "total_tracked": 208,
- "present": 187
+ "restored": [],
+ "total_tracked": 209,
+ "present": 188
 }
