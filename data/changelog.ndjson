@@ -52,3 +52,4 @@
 {"date": "2026-12-16", "appeared": [], "disappeared": ["reworkd", "opslane"], "restored": [], "total_tracked": 207, "present": 185}
 {"date": "2026-12-20", "appeared": ["microsandbox"], "disappeared": [], "restored": ["onetriangle"], "total_tracked": 208, "present": 187}
 {"date": "2026-12-21", "appeared": ["stably-ai-orca"], "disappeared": [], "restored": [], "total_tracked": 209, "present": 188}
+{"date": "2026-12-24", "appeared": [], "disappeared": ["modelence"], "restored": [], "total_tracked": 209, "present": 187}
